@@ -1,0 +1,30 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "nama": "Kota Bandung", "tipe": "Kota", "warna": "#1D4ED8" },
+      "geometry": { "type": "Polygon", "coordinates": [[[107.555, -6.855], [107.675, -6.865], [107.715, -6.935], [107.645, -6.968], [107.565, -6.955], [107.555, -6.855]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "nama": "Kota Cimahi", "tipe": "Kota", "warna": "#059669" },
+      "geometry": { "type": "Polygon", "coordinates": [[[107.515, -6.842], [107.565, -6.855], [107.565, -6.915], [107.515, -6.905], [107.515, -6.842]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "nama": "Kabupaten Bandung Barat", "tipe": "Kabupaten", "warna": "#D97706" },
+      "geometry": { "type": "Polygon", "coordinates": [[[107.445, -6.805], [107.615, -6.805], [107.565, -6.855], [107.515, -6.842], [107.515, -6.905], [107.445, -6.895], [107.445, -6.805]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "nama": "Kabupaten Bandung", "tipe": "Kabupaten", "warna": "#7C3AED" },
+      "geometry": { "type": "Polygon", "coordinates": [[[107.515, -6.905], [107.565, -6.955], [107.645, -6.968], [107.745, -6.960], [107.735, -7.045], [107.505, -7.045], [107.515, -6.905]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "nama": "Sumedang (Koridor Jatinangor)", "tipe": "Wilayah Penyangga", "warna": "#0D9488" },
+      "geometry": { "type": "Polygon", "coordinates": [[[107.715, -6.895], [107.805, -6.895], [107.805, -6.965], [107.715, -6.960], [107.715, -6.895]]] }
+    }
+  ]
+}

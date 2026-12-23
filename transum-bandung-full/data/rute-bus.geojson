@@ -1,0 +1,10 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    { "type": "Feature", "properties": { "geojson_kode": "BUS_K1", "kode": "BUS-K1", "nama": "Koridor 1: Leuwipanjang - Alun-Alun - Stasiun", "moda": "Bus" }, "geometry": { "type": "LineString", "coordinates": [[107.5940, -6.9458], [107.6015, -6.9340], [107.6071, -6.9218], [107.6028, -6.9145]] } },
+    { "type": "Feature", "properties": { "geojson_kode": "BUS_2D", "kode": "BUS-2D", "nama": "Koridor 2D: Sarijadi - Pasteur - Alun-Alun Bandung", "moda": "Bus" }, "geometry": { "type": "LineString", "coordinates": [[107.5762, -6.8748], [107.5865, -6.8936], [107.5980, -6.9090], [107.6028, -6.9145], [107.6071, -6.9218]] } },
+    { "type": "Feature", "properties": { "geojson_kode": "BUS_K2", "kode": "BUS-K2", "nama": "Koridor 2: Padalarang - Cimahi - Alun-Alun Bandung", "moda": "Bus" }, "geometry": { "type": "LineString", "coordinates": [[107.4975, -6.8427], [107.5425, -6.8722], [107.5865, -6.8936], [107.6028, -6.9145], [107.6071, -6.9218]] } },
+    { "type": "Feature", "properties": { "geojson_kode": "BUS_K3", "kode": "BUS-K3", "nama": "Koridor 3: Baleendah - Alun-Alun - Gedung Sate", "moda": "Bus" }, "geometry": { "type": "LineString", "coordinates": [[107.6311, -7.0052], [107.6210, -6.9650], [107.6071, -6.9218], [107.6108, -6.9086], [107.6187, -6.9005]] } },
+    { "type": "Feature", "properties": { "geojson_kode": "BUS_K5", "kode": "BUS-K5", "nama": "Koridor 5: Simpang Dago - Gedung Sate - Jatinangor", "moda": "Bus" }, "geometry": { "type": "LineString", "coordinates": [[107.6135, -6.8848], [107.6187, -6.9005], [107.6558, -6.9021], [107.7150, -6.9250], [107.7745, -6.9261]] } }
+  ]
+}

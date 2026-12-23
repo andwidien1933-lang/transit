@@ -1,0 +1,11 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    { "type": "Feature", "properties": { "geojson_kode": "ANG_02", "kode": "ANG-02", "nama": "Abdul Muis (Kebon Kalapa) - Dago", "moda": "Angkot" }, "geometry": { "type": "LineString", "coordinates": [[107.6071, -6.9218], [107.6095, -6.9155], [107.6108, -6.9086], [107.6122, -6.8975], [107.6135, -6.8848]] } },
+    { "type": "Feature", "properties": { "geojson_kode": "ANG_05", "kode": "ANG-05", "nama": "Cicaheum - Ledeng", "moda": "Angkot" }, "geometry": { "type": "LineString", "coordinates": [[107.6558, -6.9021], [107.6380, -6.9008], [107.6187, -6.9005], [107.6135, -6.8848]] } },
+    { "type": "Feature", "properties": { "geojson_kode": "ANG_06", "kode": "ANG-06", "nama": "Cicaheum - Ciroyom", "moda": "Angkot" }, "geometry": { "type": "LineString", "coordinates": [[107.6558, -6.9021], [107.6320, -6.9145], [107.6108, -6.9086], [107.6028, -6.9145]] } },
+    { "type": "Feature", "properties": { "geojson_kode": "ANG_10", "kode": "ANG-10", "nama": "Stasiun Hall - Dago", "moda": "Angkot" }, "geometry": { "type": "LineString", "coordinates": [[107.6028, -6.9145], [107.6085, -6.9120], [107.6108, -6.9086], [107.6135, -6.8848]] } },
+    { "type": "Feature", "properties": { "geojson_kode": "ANG_16", "kode": "ANG-16", "nama": "Sarijadi - Stasiun Hall (Via Pasteur)", "moda": "Angkot" }, "geometry": { "type": "LineString", "coordinates": [[107.5762, -6.8748], [107.5815, -6.8860], [107.5865, -6.8936], [107.5960, -6.9065], [107.6028, -6.9145]] } },
+    { "type": "Feature", "properties": { "geojson_kode": "ANG_CMH", "kode": "ANG-CMH", "nama": "Cimahi - Leuwipanjang", "moda": "Angkot" }, "geometry": { "type": "LineString", "coordinates": [[107.5425, -6.8722], [107.5580, -6.8960], [107.5760, -6.9250], [107.5940, -6.9458]] } }
+  ]
+}

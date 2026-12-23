@@ -1,0 +1,9 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    { "type": "Feature", "properties": { "kecamatan": "Sukasari", "wilayah": "Kota Bandung" }, "geometry": { "type": "Polygon", "coordinates": [[[107.565, -6.855], [107.602, -6.855], [107.602, -6.885], [107.565, -6.885], [107.565, -6.855]]] } },
+    { "type": "Feature", "properties": { "kecamatan": "Coblong & Bandung Wetan", "wilayah": "Kota Bandung" }, "geometry": { "type": "Polygon", "coordinates": [[[107.602, -6.875], [107.630, -6.875], [107.630, -6.915], [107.602, -6.915], [107.602, -6.875]]] } },
+    { "type": "Feature", "properties": { "kecamatan": "Regol & Cicendo", "wilayah": "Kota Bandung" }, "geometry": { "type": "Polygon", "coordinates": [[[107.585, -6.905], [107.620, -6.905], [107.620, -6.935], [107.585, -6.935], [107.585, -6.905]]] } },
+    { "type": "Feature", "properties": { "kecamatan": "Cimahi Tengah", "wilayah": "Kota Cimahi" }, "geometry": { "type": "Polygon", "coordinates": [[[107.525, -6.860], [107.560, -6.860], [107.560, -6.890], [107.525, -6.890], [107.525, -6.860]]] } }
+  ]
+}

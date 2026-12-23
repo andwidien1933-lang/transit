@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TRANSUM BANDUNG - Sistem Informasi Transportasi Umum</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Leaflet CSS untuk peta -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="nav-brand">
+      <h1>TRANSUM <span>BANDUNG</span></h1>
+      <p>Sistem Informasi Transportasi Umum Bandung Raya</p>
+    </div>
+    <nav class="nav-links">
+      <a href="#">Cari Rute</a>
+      <a href="#">Rute & Jadwal</a>
+      <a href="#">Tarif</a>
+      <a href="#">Tentang Kami</a>
+      <button class="btn-auth">Masuk / Daftar</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- KOLOM KIRI -->
+    <section>
+      <div class="hero-banner">
+        <div class="hero-badge">✓ Data Jaringan & Tarif Bandung Raya Terverifikasi</div>
+        <h2>Transportasi Umum Lebih Mudah di Bandung Raya</h2>
+        <p>Cari rute berdasarkan lokasi GPS Anda, dapatkan rekomendasi Angkot, Bus, maupun kombinasi multimoda lintas wilayah Bandung Raya.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h3>Cari Perjalanan</h3>
+          <span class="gps-pill"><span class="gps-dot"></span> GPS Siap</span>
+        </div>
+
+        <div class="input-row">
+          <div class="input-group">
+            <label for="lokasi-asal">Lokasi Anda (GPS / Manual)</label>
+            <select id="lokasi-asal">
+              <option>Halte Sarijadi (Jl. Sarijadi Raya) — Kota Bandung</option>
+              <option>Terminal Ledeng — Kota Bandung</option>
+              <option>Stasiun Bandung — Kota Bandung</option>
+              <option>Alun-Alun Bandung — Kota Bandung</option>
+            </select>
+          </div>
+          <button class="btn-navy" type="button" onclick="alert('Fitur GPS siap digunakan!')">Gunakan Lokasi Saya</button>
+        </div>
+
+        <div class="input-row">
+          <div class="input-group">
+            <label for="lokasi-tujuan">Tujuan Perjalanan (Pilih Daftar atau Klik Peta)</label>
+            <select id="lokasi-tujuan">
+              <option>Halte Alun-Alun Bandung — Kota Bandung</option>
+              <option>Gedung Sate — Kota Bandung</option>
+              <option>ITB Ganesha — Kota Bandung</option>
+              <option>Pasteur — Kota Bandung</option>
+            </select>
+          </div>
+          <button class="btn-outline" type="button" onclick="alert('Silakan klik titik di peta!')">Pilih di Peta</button>
+        </div>
+
+        <button class="btn-cta-red" type="button" onclick="alert('Mencari rekomendasi rute terbaik...')">CARI REKOMENDASI TRANSPORTASI</button>
+      </div>
+    </section>
+
+    <!-- KOLOM KANAN (PETA) -->
+    <section>
+      <div class="card">
+        <div class="card-header">
+          <h3>Peta Rute Transportasi Bandung Raya</h3>
+        </div>
+        <div id="map" style="height: 460px; border-radius: 12px; z-index: 1;"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script>
+    // Inisialisasi peta Bandung
+    const map = L.map('map').setView([-6.895, 107.600], 13);
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '&copy; OpenStreetMap contributors | TRANSUM BANDUNG'
+    }).addTo(map);
+
+    // Contoh rute Sarijadi ke Alun-Alun
+    const routeCoords = [
+      [-6.8761, 107.5754], // Sarijadi
+      [-6.8920, 107.5880], // Pasteur / Sukajadi
+      [-6.9147, 107.6098]  // Alun-Alun Bandung
+    ];
+    L.polyline(routeCoords, {color: '#d9261c', weight: 5}).addTo(map);
+    L.marker(routeCoords[0]).addTo(map).bindPopup('<b>A: Halte Sarijadi</b>').openPopup();
+    L.marker(routeCoords[2]).addTo(map).bindPopup('<b>B: Halte Alun-Alun Bandung</b>');
+  </script>
+</body>
+</html>
